@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../Arduino"
+		},
+		{
+			"name": "Zev",
+			"path": ".."
+		},
+		{
+			"name": "260219-172351-arduino-blink",
+			"path": "../../260219-172351-arduino-blink"
+		}
+	],
+	"settings": {}
+}
